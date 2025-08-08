@@ -1,0 +1,22 @@
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Виртуальные окружения
+venv/
+.env/
+.venv/
+ENV/
+env/
+
+# Файлы логов и временные файлы
+*.log
+*.tmp
+*.swp
+.DS_Store
+
